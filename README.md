@@ -1,5 +1,5 @@
-# waminingresourceandperformance
-# WA Mining & Resources Industry Performance Analysis (FY2015–16 to FY2024–25)
+
+# WA Mining Resource & Performance Analysis (FY2015–16 to FY2024–25)
 
 ## 📌 Project Overview
 
