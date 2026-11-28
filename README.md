@@ -102,7 +102,7 @@ The report consists of six analytical sections:
 ### Regional Mining Landscape
 ![Regional Mining Landscape](<images/04_WA Mining_Regional Mining Landcape.png>)
 ### Exploration & Development Outlook 
-![Exploration & Development Outlook](<images/05_Exploration & Development Outlook.png>)
+![Exploration & Development Outlook](<images/05_WA Mining_Exploration and Development Outlook.png>)
 ### Resources & Mining Geography
 ![Resources & Mining Geography](<images/06_WA Mining_Resources and Mining Geography.png>)
 
