@@ -1,7 +1,7 @@
 
 # WA Mining Resource & Performance Analysis (FY2015–16 to FY2024–25)
 
-## 📌 Project Overview
+## Project Overview
 
 This project explores Western Australia's mining and resources industry through an end-to-end data analytics approach, combining historical industry performance data with the latest available mining project and mineral resource information.
 
@@ -11,7 +11,7 @@ The objective is to transform publicly available WA Government datasets into mea
 
 ---
 
-## 🎯 Business Objectives
+## Business Objectives
 
 The project aims to answer key industry and business questions:
 
@@ -24,7 +24,7 @@ The project aims to answer key industry and business questions:
 
 ---
 
-## 📊 Data Sources
+## Data Sources
 
 The analysis uses publicly available Western Australian Government datasets, including:
 
@@ -44,7 +44,7 @@ The analysis uses publicly available Western Australian Government datasets, inc
 
 ---
 
-## 🛠️ Technical Implementation
+## Technical Implementation
 
 ### 1. Data Cleaning & ETL – SQL Server
 
@@ -80,14 +80,18 @@ Developed an interactive Power BI report using DAX measures, dynamic KPIs, compa
 
 ---
 
-## 📈 Dashboard Structure
+## Dashboard Structure
 
 The report consists of six analytical sections:
 
 | Page | Analytical Focus |
 |---|---|
 | 1. Executive Summary | Overall industry performance and key indicators |
+![Executive Summary](WA Mining_Executive Summary_01.png)
+
 | 2. Commodity Performance | Production, export values and commodity trends |
+
+
 | 3. Economic Contribution & Workforce | Economic significance and mining employment |
 | 4. Regional Mining Landscape | Geographic distribution of mining activities |
 | 5. Exploration & Development Outlook | Project stages and development pipeline |
@@ -95,7 +99,7 @@ The report consists of six analytical sections:
 
 ---
 
-## 🧠 Key Learning & Challenges
+## Key Learning & Challenges
 
 This project provided practical experience in:
 
@@ -109,7 +113,7 @@ This project provided practical experience in:
 
 ---
 
-## 💻 Technical Skills Demonstrated
+## Technical Skills Demonstrated
 
 | Category | Skills |
 |---|---|
@@ -123,7 +127,7 @@ This project provided practical experience in:
 
 ---
 
-## ⚠️ Data Limitations & Considerations
+## Data Limitations & Considerations
 
 - Historical datasets may have different reporting periods and measurement units.
 - Some records may contain missing, undisclosed or suppressed values.
@@ -135,7 +139,7 @@ These limitations have been considered when preparing the analytical datasets an
 
 ---
 
-## 🌱 Project Outcome
+## Project Outcome
 
 This project strengthened my ability to approach data analytics from both technical and business perspectives.
 
