@@ -93,8 +93,8 @@ The report consists of six analytical sections:
 | 5. Exploration & Development Outlook | Project stages and development pipeline |
 | 6. Resources & Mining Geography | Mineral resources and spatial distribution |
 
-### 1. Executive Summary
-!(WA Mining_Executive Summary_01a.png)
+### Executive Summary
+! (images/01_WA Mining_Executive Summary.png)
 
 ---
 
