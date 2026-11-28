@@ -87,15 +87,14 @@ The report consists of six analytical sections:
 | Page | Analytical Focus |
 |---|---|
 | 1. Executive Summary | Overall industry performance and key indicators |
-![Executive Summary](WA Mining_Executive Summary_01.png)
-
 | 2. Commodity Performance | Production, export values and commodity trends |
-
-
 | 3. Economic Contribution & Workforce | Economic significance and mining employment |
 | 4. Regional Mining Landscape | Geographic distribution of mining activities |
 | 5. Exploration & Development Outlook | Project stages and development pipeline |
 | 6. Resources & Mining Geography | Mineral resources and spatial distribution |
+
+### 1. Executive Summary
+!(WA Mining_Executive Summary_01a.png)
 
 ---
 
