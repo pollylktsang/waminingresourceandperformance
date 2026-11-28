@@ -94,17 +94,17 @@ The report consists of six analytical sections:
 | 6. Resources & Mining Geography | Mineral resources and spatial distribution |
 
 ### Executive Summary
-![Executive Summary](<Images/01_WA Mining_Executive Summary.png>)
+![Executive Summary](<images/01_WA Mining_Executive Summary.png>)
 ### Commodity Performance 
-![Commodity Performance](<Images/02_WA Mining_Commodity Performance.png>)
+![Commodity Performance](<images/02_WA Mining_Commodity Performance.png>)
 ### Economic Contribution
-![Economic Contribution](<Images/03_WA Mining_Economic Contribution.png>)
+![Economic Contribution](<images/03_WA Mining_Economic Contribution.png>)
 ### Regional Mining Landscape
-![Regional Mining Landscape](<Images/04_WA Mining_Regional Mining Landcape.png>)
+![Regional Mining Landscape](<images/04_WA Mining_Regional Mining Landcape.png>)
 ### Exploration & Development Outlook 
-![Exploration & Development Outlook](<Images/05_Exploration & Development Outlook.png>)
+![Exploration & Development Outlook](<images/05_Exploration & Development Outlook.png>)
 ### Resources & Mining Geography
-![Resources & Mining Geography](<Images/06_WA Mining_Resources and Mining Geography.png>)
+![Resources & Mining Geography](<images/06_WA Mining_Resources and Mining Geography.png>)
 
 ---
 
