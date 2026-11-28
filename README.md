@@ -123,46 +123,6 @@ This project provided practical experience in:
 
 ---
 
-## 📂 Project Repository Structure
-
-Suggested repository organisation:
-
-```text
-WA-Mining-Resources-Analytics/
-│
-├── README.md
-│
-├── Data/
-│   ├── Raw/
-│   └── Processed/
-│
-├── SQL/
-│   ├── 01_Database_Setup/
-│   ├── 02_Data_Import/
-│   ├── 03_Data_Cleaning/
-│   ├── 04_Data_Modelling/
-│   └── 05_Analytical_Views/
-│
-├── PowerBI/
-│   └── WA_Mining_Resources_Analysis.pbix
-│
-├── Screenshots/
-│   ├── 01_Executive_Summary.png
-│   ├── 02_Commodity_Performance.png
-│   ├── 03_Economic_Contribution.png
-│   ├── 04_Regional_Mining.png
-│   ├── 05_Exploration_Outlook.png
-│   └── 06_Resources_Geography.png
-│
-└── Documentation/
-    ├── Data_Dictionary.md
-    └── Data_Model.png
-```
-
-*Repository structure is a suggested layout and can be adjusted to match the actual uploaded files.*
-
----
-
 ## ⚠️ Data Limitations & Considerations
 
 - Historical datasets may have different reporting periods and measurement units.
